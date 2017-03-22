@@ -31,3 +31,7 @@ Demonstrate and explain query for specific room availability.
 
 ### Lecture queries
 Demonstrate and explain query for specific room availability.
+
+## Conclusion
+
+### References
