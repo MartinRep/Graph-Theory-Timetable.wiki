@@ -208,9 +208,3 @@ And the result of the query as text:
 └───────────────────────┴────────────────┴───────────┘
 ```   
 The **type(timeslot)** represent day and time of lecture M12 means Monday at 12:00.
-
-### References
-[1] GMIT. Galway mayo institute of technology - web timetables. http://timetable.gmit.ie/.  
-[2] Scraper extension.  https://chrome.google.com/webstore/detail/scraper/mbigbapnjcgaffohmbkdlecaccepngjd  
-[3] CSV import https://neo4j.com/developer/guide-importing-data-and-etl/  
-[4] Spreadsheet import https://neo4j.com/blog/importing-data-into-neo4j-the-spreadsheet-way/
