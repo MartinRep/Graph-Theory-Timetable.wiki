@@ -180,8 +180,8 @@ And the result of the query as text:
 ```   
 The **type(timeslot)** represent day and time of lecture TU10 means Tuesday at 10:00.  
 
-### Lecturer query
-To get the timetable for the specific Lecture. Here's the example for **Damien** who lecture 2 modules in this example:  
+### Staff query
+To get the timetable for the specific Staff. Here's the example for **Damien** who lecture 2 modules in this example:  
 ``` MATCH (l:Staff{name:'Damien'})-[:LECTURE]-(m:Module)-[timeslot]-(room) WHERE type(timeslot) <> "TOUGHT_IN" RETURN m.name,type(timeslot), room.name ```   
 And the result of the query as text:  
  ```
