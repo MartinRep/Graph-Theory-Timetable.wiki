@@ -51,7 +51,7 @@ Are represented as Nodes and are only directly connected to the Group only by re
 Are represented as Nodes and are only directly connected to the Module only by relationship _LECTURE_ type. Labels can be expanded to include the number of maximum hours available to work or even specific timeslots. This allows to assign staff to different modules in regards of qualification and their available timeslots.
 
 ### Timeslots
-Are represented as Relationships between Modules and Rooms. 
+Are represented as Relationships between Modules and Rooms. Type of relationship is specific for the day of the week and time. ** The timeslot is a whole one hour.** They have only one property **type** which determines the group of Students affected. Type _Lecture_ applies to all the groups. This must be applied by API logic. Examples: M9 - Monday from 9:00 until Monday @ 10:00, TU12 - Tuesday from 12:00 until Tuesday @ 13:00. This allows modifying of the timetable by dropping only the timeslot relationships and leaving the rest of the database intact and ready for reuse. 
 
 ### References
 [1] GMIT. Galway mayo institute of technology - web timetables. http://timetable.gmit.ie/.  
