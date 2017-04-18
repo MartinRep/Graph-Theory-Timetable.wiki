@@ -45,8 +45,16 @@ A **Student** is part of the sub **Group** student in a class. This solution giv
 ``` CREATE (groupA)-[:IN]->(CSDY3S6) ```  
 A **Group** is part of the **Program**.  
 
-``` CREATE (graph)-[:W10{type:['Lecture']}]->(R938) ```
-And Finally, **Program** is assigned the **Room** with specific relationship _:W10_ which specify timeslot of Wednesday at 10:00. The type of timeslot can be Lecture for all the groups of Students in the Program or _'Group A'_ for the specific group practical lesson.  
+### Populating the timetable
+
+``` CREATE (graph)-[:W10{type:['Lecture']}]->(R938) ```  
+The **Program** is assigned the **Room** with specific relationship _:W10_ which specify timeslot of Wednesday at 10:00.   The type of timeslot can be Lecture for all the groups of Students in the Program or _'Group A'_ for the specific group practical lesson. Here is the **important** part where API must implement logic when creating an actual timetable and check if the room is available in a particular timeslot by checking the existence of _type(timeslot)_ and prevent overuse of the room by counting room's relationships.  
+
+**Example**: ``` MATCH  (r:Room{name:'938'})-[tSlot]-() WHERE type(tSlot) <> 'W10' RETURN r.name ```  
+Query will return name of the room if the timeslot is available, returns null if it is already occupied.  
+
+**Example**: ``` MATCH (r:Room)-[tSlot]-() RETURN r.name,count(tSlot) ```  
+This Query will return name of the room with the number of hours already ocupied. 
 
 ## Queries
 Here are the few queries as example.
