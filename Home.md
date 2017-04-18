@@ -22,24 +22,6 @@ copied or scraped from GMIT’s timetabling website, or otherwise obtained.
 You should include, as a separate section in your design document, how you
 obtained the data in your prototype database.
 
-## Implementation
-
-### Create database
-How to create first nodes and relations between them. Include Cypher queries.
-
-### Student queries
-Demonstrate and explain query for individual student timetable.
-
-### Room queries
-Demonstrate and explain query for specific room availability.
-
-### Lecture queries
-Demonstrate and explain query for specific room availability.
-
-### Future database expansion
-Explain and demonstrate how simple is to expand on DB, just by adding new properties to nodes. New skills of lecturer, new modules for a student.
-
-## Conclusion
 
 ### References
 [1] GMIT. Galway mayo institute of technology - web timetables.
