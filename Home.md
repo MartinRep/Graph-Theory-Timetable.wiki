@@ -22,15 +22,6 @@ copied or scraped from GMIT’s timetabling website, or otherwise obtained.
 You should include, as a separate section in your design document, how you
 obtained the data in your prototype database.
 
-## Design
-Describe in detail function of nodes and relationships in this project. What is gonna be implemented as Node and what as a relationship. 
-
-### Future database expansion
-Explain and demonstrate how simple is to expand on DB, just by adding new properties to nodes. New skills of lecturer, new modules for a student.
-
-###Use of Graph database.
-!Include advantages for creating a new timetable, only by dropping relations, keeping all nodes.!
-
 ## Implementation
 
 ### Create database
@@ -44,6 +35,9 @@ Demonstrate and explain query for specific room availability.
 
 ### Lecture queries
 Demonstrate and explain query for specific room availability.
+
+### Future database expansion
+Explain and demonstrate how simple is to expand on DB, just by adding new properties to nodes. New skills of lecturer, new modules for a student.
 
 ## Conclusion
 
