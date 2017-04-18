@@ -28,23 +28,53 @@ The rest of the prototype data to created students and relationships between the
 ```
 
 ### Create database
-First, we create Department as that node sits on the top of the structural tree.   
+First, we create **Department** as that node sits on the top of the structural tree.   
 ``` CREATE (DCSAP:Department {name:"Galway Campus - Dept of Computer Science & Applied Physics"})```  
 This node doesn't contain any other information than a name. Further info can be included if necessary.  
 Department is created with session variable _DCSAP_ for later reference in creating relationships between Department and Programmes it includes.
 
-To create the Program:  
+To create the **Program**:  
 ``` CREATE (CSDY3S6:Program {name:"G-KSOFG73 BSc in Computing in Software Development L7 Yr 3 Sem 6"}) ```  
 This example includes Module with temporary/query id:_CSDY3S6_, which we use later as a reference.  
 
-To create the Module:  
+To create the **Module**:  
 ``` CREATE (graph:Module {name:"Graph Theory", lH:2, pH:1, Period:"Y3S2", pRoom:"none"}) ```   
 Module Node contains the number of lecture and practical hours, the period of the module this program is thought and any special room required for practical part of the module.  
 
-To create the Staff:  
+To create the **Staff**:  
 ``` CREATE (lect1:Staff {name:"Ian"}) ```   
 Staff node contains in this example just the name. More information like maximum hours available to lecture, a full-time/part-part contract can be added and used further with API.
 
+To create Student **Group**:  
+``` CREATE (groupA:Group {name:"Group A"}) ```
+
+To create the **Student**:
+``` CREATE (stu1:Student {Fname:"name1", Lname:"forename1", gNumber:"G00123456", dob:"01/01/1997"}) ```
+
+To create the **Room**:  
+``` CREATE (R938:Room {name:"938", capacity:60, location:"Galway Dublin road", type:"lecture"}) ```  
+
+### And now we create relationships between the Nodes we created.  
+
+``` CREATE (CSDY3S6)-[:PART_OF]->(DCSAP) ```
+A **Program** is part of a **Department**. We are using temporary references we used when creating Nodes. Those are only session/query references. Must be used in the same query!  
+
+``` CREATE (graph)-[:TOUGHT_IN {period:['Semester 6']}]->(CSDY3S6) ```  
+A **Module** is though in a **Program** and is though in 6 semester of the Program, this gives a space for a change if Module plan changes.
+
+``` CREATE (lect1)-[:LECTURE]->(graph) ```  
+A **Lecturer** is teaching the **Module**. This relationship can be used by multiple lecturers, depending on how many are qualified to teach the Module.  
+
+
+
+``` CREATE (stu1)-[:PART_OF{group:['A']}]->(groupA) ```  
+A **Student** is part of the sub **Group** student in a class. This solution gives freedom to be part of different groups like societies in a case of Room booking for a special occasion.
+
+``` CREATE (groupA)-[:IN]->(CSDY3S6) ```
+A **Group** is part of the **Program**.  
+
+``` CREATE (graph)-[:W10{type:['Lecture']}]->(R938) ```
+And Finally, **Program** is assigned the **Room** with specific relationship _:W10_ which specify timeslot of Wednesday at 10:00 and type of timeslot. Lecture for all the groups of Students in the Program or _'Group A'_ for the specific groups practical lesson.
 
 
 ### Student queries
