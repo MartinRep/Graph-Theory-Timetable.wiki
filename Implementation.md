@@ -51,13 +51,14 @@ A **Group** is part of the **Program**.
 The **Program** is assigned the **Room** with specific relationship _:W10_ which specify timeslot of Wednesday at 10:00.   The type of timeslot can be Lecture for all the groups of Students in the Program or _'Group A'_ for the specific group practical lesson. Here is the **important** part where API must implement logic when creating an actual timetable and check if the room is available in a particular timeslot by checking the existence of _type(timeslot)_ and prevent overuse of the room by counting room's relationships.  
 
 **Example**: ``` MATCH  (r:Room{name:'938'})-[tSlot]-() WHERE type(tSlot) <> 'W10' RETURN r.name ```  
-Query will return name of the room if the timeslot is available, returns null if it is already occupied.  
+_Is the room 938 free on Wednesday at 10:00?_   
+Query will return name of the room if the timeslot is available, returns null if it is already occupied.
 
 **Example**: ``` MATCH (r:Room)-[tSlot]-() RETURN r.name,count(tSlot) ```  
 This Query will return name of the room with the number of hours already ocupied. 
 
 ## Queries
-Here are the few queries as example.
+A few example queries.
 
 ### Program query
 To get the timetable for the specific program. Here's the example for the **G-KSOFG73 BSc in Computing in Software Development L7 Yr 3 Sem 6**:
