@@ -28,7 +28,24 @@ The rest of the prototype data to created students and relationships between the
 ```
 
 ### Create database
-How to create first nodes and relations between them. Include Cypher queries.
+First, we create Department as that node sits on the top of the structural tree.   
+``` CREATE (DCSAP:Department {name:"Galway Campus - Dept of Computer Science & Applied Physics"})```  
+This node doesn't contain any other information than a name. Further info can be included if necessary.  
+Department is created with session variable _DCSAP_ for later reference in creating relationships between Department and Programmes it includes.
+
+To create the Program:  
+``` CREATE (CSDY3S6:Program {name:"G-KSOFG73 BSc in Computing in Software Development L7 Yr 3 Sem 6"}) ```  
+This example includes Module with temporary/query id:_CSDY3S6_, which we use later as a reference.  
+
+To create the Module:  
+``` CREATE (graph:Module {name:"Graph Theory", lH:2, pH:1, Period:"Y3S2", pRoom:"none"}) ```   
+Module Node contains the number of lecture and practical hours, the period of the module this program is thought and any special room required for practical part of the module.  
+
+To create the Staff:  
+``` CREATE (lect1:Staff {name:"Ian"}) ```   
+Staff node contains in this example just the name. More information like maximum hours available to lecture, a full-time/part-part contract can be added and used further with API.
+
+
 
 ### Student queries
 Demonstrate and explain query for individual student timetable.
