@@ -44,7 +44,7 @@ Are represented as Nodes and are directly connected to Program by relationship _
 ### Groups
 Are represented as Nodes and are directly connected to the Program by relationship _IN_ and have a label type of **name**. This allows keeping the structure of the groups intact when the class is progressing to next year. Just by changing the relationship connection from one Program to another the groups will progress to another year. This can minimalise the need of updating timetable every year if no other major changes occur in the structure of Programmes.  
 
-### Student
+### Students
 Are represented as Nodes and are only directly connected to the Group only by relationship _PART_OF_ type which has a property of **group** and has a labels of type **Lname** as Last Name, **Fname** as First name, **dob** as Date of birth and gNumber as unique GMIT identifier.
 
 ### Staff
