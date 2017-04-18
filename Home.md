@@ -59,14 +59,9 @@ Demonstrate and explain query for specific room availability.
 ### References
 [1] GMIT. Galway mayo institute of technology - web timetables.
 http://timetable.gmit.ie/
-
 [2] Neo Technology Inc. Neo4j: The world’s leading graph database.
 https://neo4j.com/
-
 [3] Atomicity Consistency Isolation Durability (ACID) is a concept referring to a database system’s four transaction properties: atomicity, consistency, isolation, and durability.
-
 [4] DB-Engines Ranking of Graph DBMS. DB-Engines. February 2016. Retrieved 2016-02-28
-
 [5] The GNU General Public License (GNU GPL or GPL) is a widely used free software license, which guarantees end users the freedom to run, study, share and modify the software.
-
 [6] The Neo4j Manual v2.1.5.
