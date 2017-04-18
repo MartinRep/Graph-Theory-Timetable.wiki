@@ -55,9 +55,10 @@ To create the **Room**:
 ``` CREATE (R938:Room {name:"938", capacity:60, location:"Galway Dublin road", type:"lecture"}) ```  
 
 ### And now we create relationships between the Nodes we created.  
+**We are using temporary references we used when creating Nodes. Those are only session/query references. Must be used in the same query!**  
 
 ``` CREATE (CSDY3S6)-[:PART_OF]->(DCSAP) ```
-A **Program** is part of a **Department**. We are using temporary references we used when creating Nodes. Those are only session/query references. Must be used in the same query!  
+A **Program** is part of a **Department**. 
 
 ``` CREATE (graph)-[:TOUGHT_IN {period:['Semester 6']}]->(CSDY3S6) ```  
 A **Module** is though in a **Program** and is though in 6 semester of the Program, this gives a space for a change if Module plan changes.
@@ -87,6 +88,6 @@ Demonstrate and explain query for specific room availability.
 
 ### References
 [1] GMIT. Galway mayo institute of technology - web timetables. http://timetable.gmit.ie/.  
-[2] Scraper extension.https://chrome.google.com/webstore/detail/scraper/mbigbapnjcgaffohmbkdlecaccepngjd  
+[2] Scraper extension.  https://chrome.google.com/webstore/detail/scraper/mbigbapnjcgaffohmbkdlecaccepngjd  
 [3] CSV import https://neo4j.com/developer/guide-importing-data-and-etl/  
 [4] Spreadsheet import https://neo4j.com/blog/importing-data-into-neo4j-the-spreadsheet-way/
