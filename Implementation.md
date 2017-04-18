@@ -151,11 +151,11 @@ And the result of the query as text:
 
 ### Room query
 To get the timetable for the specific room. Here's the example for the **room 436**:  
-``` MATCH (r:Room{name:'436'})-[timeslot]-(module)-[:LECTURE]-(lecture) return type(timeslot),module.name,lecture ```  
+``` MATCH (r:Room{name:'436'})-[timeslot]-(module)-[:LECTURE]-(lecturer) return type(timeslot),module.name,lecturer ```  
 And the result of the query as text:  
  ```
 ╒════════════════╤══════════════════╤═════════════════╕  
-│"type(timeslot)"│"module.name"     │"lecture"        │  
+│"type(timeslot)"│"module.name"     │"lecturer"       │  
 ╞════════════════╪══════════════════╪═════════════════╡  
 │"TH15"          │"Server Side RAD" │{"name":"Gerard"}│  
 ├────────────────┼──────────────────┼─────────────────┤  
@@ -180,7 +180,7 @@ And the result of the query as text:
 ```   
 The **type(timeslot)** represent day and time of lecture TU10 means Tuesday at 10:00.  
 
-### Lecture query
+### Lecturer query
 To get the timetable for the specific Lecture. Here's the example for **Damien** who lecture 2 modules in this example:  
 ``` MATCH (l:Staff{name:'Damien'})-[:LECTURE]-(m:Module)-[timeslot]-(room) WHERE type(timeslot) <> "TOUGHT_IN" RETURN m.name,type(timeslot), room.name ```   
 And the result of the query as text:  
