@@ -77,10 +77,105 @@ A **Group** is part of the **Program**.
 ``` CREATE (graph)-[:W10{type:['Lecture']}]->(R938) ```
 And Finally, **Program** is assigned the **Room** with specific relationship _:W10_ which specify timeslot of Wednesday at 10:00. The type of timeslot can be Lecture for all the groups of Students in the Program or _'Group A'_ for the specific group practical lesson.  
 
-### Student queries
-Demonstrate and explain query for individual student timetable.
+### Program query
+To get the timetable for the specific program. Here's the example for the **G-KSOFG73 BSc in Computing in Software Development L7 Yr 3 Sem 6**:
+``` MATCH (p:Program{name:'G-KSOFG73 BSc in Computing in Software Development L7 Yr 3 Sem 6'})-[:TOUGHT_IN]-(m:Module)-timeslot]-(room) WHERE type(timeslot) <> "TOUGHT_IN" RETURN m.name as module,type(timeslot) as timeslot, room.name as name ```  
+And the result of the query as text:  
+ ```
+╒═════════════════════════════╤══════════╤════════╕
+│"module"                     │"timeslot"│"name"  │
+╞═════════════════════════════╪══════════╪════════╡
+│"Server Side RAD"            │"TH15"    │"436"   │
+├─────────────────────────────┼──────────┼────────┤
+│"Server Side RAD"            │"TH14"    │"436"   │
+├─────────────────────────────┼──────────┼────────┤
+│"Server Side RAD"            │"TU17"    │"436"   │
+├─────────────────────────────┼──────────┼────────┤
+│"Server Side RAD"            │"TU16"    │"436"   │
+├─────────────────────────────┼──────────┼────────┤
+│"Server Side RAD"            │"W13"     │"997"   │
+├─────────────────────────────┼──────────┼────────┤
+│"Server Side RAD"            │"M16"     │"436"   │
+├─────────────────────────────┼──────────┼────────┤
+│"Server Side RAD"            │"M17"     │"436"   │
+├─────────────────────────────┼──────────┼────────┤
+│"Server Side RAD"            │"LECTURE" │"Gerard"│
+├─────────────────────────────┼──────────┼────────┤
+│"Mobile Applications 2"      │"TH11"    │"PF18"  │
+├─────────────────────────────┼──────────┼────────┤
+│"Mobile Applications 2"      │"TH10"    │"PF18"  │
+├─────────────────────────────┼──────────┼────────┤
+│"Mobile Applications 2"      │"TH9"     │"PF18"  │
+├─────────────────────────────┼──────────┼────────┤
+│"Mobile Applications 2"      │"TH12"    │"PF18"  │
+├─────────────────────────────┼──────────┼────────┤
+│"Mobile Applications 2"      │"TU11"    │"470"   │
+├─────────────────────────────┼──────────┼────────┤
+│"Mobile Applications 2"      │"TU12"    │"470"   │
+├─────────────────────────────┼──────────┼────────┤
+│"Mobile Applications 2"      │"M13"     │"223"   │
+├─────────────────────────────┼──────────┼────────┤
+│"Mobile Applications 2"      │"M12"     │"223"   │
+├─────────────────────────────┼──────────┼────────┤
+│"Mobile Applications 2"      │"LECTURE" │"Damien"│
+├─────────────────────────────┼──────────┼────────┤
+│"Database Management Systems"│"F10"     │"482"   │
+├─────────────────────────────┼──────────┼────────┤
+│"Database Management Systems"│"F9"      │"482"   │
+├─────────────────────────────┼──────────┼────────┤
+│"Database Management Systems"│"W16"     │"995"   │
+├─────────────────────────────┼──────────┼────────┤
+│"Database Management Systems"│"TH15"    │"483"   │
+├─────────────────────────────┼──────────┼────────┤
+│"Database Management Systems"│"TH14"    │"483"   │
+├─────────────────────────────┼──────────┼────────┤
+│"Database Management Systems"│"TU11"    │"482"   │
+├─────────────────────────────┼──────────┼────────┤
+│"Database Management Systems"│"TU12"    │"482"   │
+├─────────────────────────────┼──────────┼────────┤
+│"Database Management Systems"│"TU9"     │"481"   │
+├─────────────────────────────┼──────────┼────────┤
+│"Database Management Systems"│"TU10"    │"481"   │
+├─────────────────────────────┼──────────┼────────┤
+│"Database Management Systems"│"M10"     │"994"   │
+├─────────────────────────────┼──────────┼────────┤
+│"Database Management Systems"│"LECTURE" │"Deidre"│
+├─────────────────────────────┼──────────┼────────┤
+│"Professional Practice"      │"W11"     │"208"   │
+├─────────────────────────────┼──────────┼────────┤
+│"Professional Practice"      │"LECTURE" │"Damien"│
+├─────────────────────────────┼──────────┼────────┤
+│"Software Testing"           │"TU15"    │"436"   │
+├─────────────────────────────┼──────────┼────────┤
+│"Software Testing"           │"W15"     │"939"   │
+├─────────────────────────────┼──────────┼────────┤
+│"Software Testing"           │"TU14"    │"436"   │
+├─────────────────────────────┼──────────┼────────┤
+│"Software Testing"           │"TU9"     │"436"   │
+├─────────────────────────────┼──────────┼────────┤
+│"Software Testing"           │"TU10"    │"436"   │
+├─────────────────────────────┼──────────┼────────┤
+│"Software Testing"           │"M16"     │"481"   │
+├─────────────────────────────┼──────────┼────────┤
+│"Software Testing"           │"M17"     │"481"   │
+├─────────────────────────────┼──────────┼────────┤
+│"Software Testing"           │"LECTURE" │"Martin"│
+├─────────────────────────────┼──────────┼────────┤
+│"Graph Theory"               │"F11"     │"482"   │
+├─────────────────────────────┼──────────┼────────┤
+│"Graph Theory"               │"W9"      │"162"   │
+├─────────────────────────────┼──────────┼────────┤
+│"Graph Theory"               │"W10"     │"938"   │
+├─────────────────────────────┼──────────┼────────┤
+│"Graph Theory"               │"TU12"    │"379"   │
+├─────────────────────────────┼──────────┼────────┤
+│"Graph Theory"               │"M14"     │"PF05"  │
+├─────────────────────────────┼──────────┼────────┤
+│"Graph Theory"               │"LECTURE" │"Ian"   │
+└─────────────────────────────┴──────────┴────────┘   
+ ```   
 
-### Room queries
+### Room query
 To get the timetable for the specific room. Here's the example for the **room 436**:  
 ``` MATCH (r:Room{name:'436'})-[timeslot]-(module)-[:LECTURE]-(lecture) return type(timeslot),module.name,lecture ```  
 And the result of the query as text:  
@@ -108,8 +203,10 @@ And the result of the query as text:
 ├────────────────┼──────────────────┼─────────────────┤  
 │"TU10"          │"Software Testing"│{"name":"Martin"}│  
 └────────────────┴──────────────────┴─────────────────┘  
-```
-### Lecture queries
+```   
+The **type(timeslot)** represent day and time of lecture TU10 means Tuesday at 10:00.  
+
+### Lecture query
 To get the timetable for the specific Lecture. Here's the example for **Damien** who lecture 2 modules in this example:  
 ``` MATCH (l:Staff{name:'Damien'})-[:LECTURE]-(m:Module)-[timeslot]-(room) WHERE type(timeslot) <> "TOUGHT_IN" RETURN m.name,type(timeslot), room.name ```   
 And the result of the query as text:  
@@ -135,7 +232,8 @@ And the result of the query as text:
 ├───────────────────────┼────────────────┼───────────┤
 │"Mobile Applications 2"│"M12"           │"223"      │
 └───────────────────────┴────────────────┴───────────┘
-```
+```   
+The **type(timeslot)** represent day and time of lecture M12 means Monday at 12:00.
 
 ### References
 [1] GMIT. Galway mayo institute of technology - web timetables. http://timetable.gmit.ie/.  
