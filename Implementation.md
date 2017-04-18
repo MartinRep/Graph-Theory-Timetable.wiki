@@ -45,10 +45,10 @@ To create the **Staff**:
 ``` CREATE (lect1:Staff {name:"Ian"}) ```   
 Staff node contains in this example just the name. More information like maximum hours available to lecture, a full-time/part-part contract can be added and used further with API.
 
-To create Student **Group**:  
+To create the Student **Group**:  
 ``` CREATE (groupA:Group {name:"Group A"}) ```
 
-To create the **Student**:
+To create the **Student**:  
 ``` CREATE (stu1:Student {Fname:"name1", Lname:"forename1", gNumber:"G00123456", dob:"01/01/1997"}) ```
 
 To create the **Room**:  
