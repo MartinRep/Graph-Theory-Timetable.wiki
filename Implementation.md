@@ -74,8 +74,7 @@ A **Student** is part of the sub **Group** student in a class. This solution giv
 A **Group** is part of the **Program**.  
 
 ``` CREATE (graph)-[:W10{type:['Lecture']}]->(R938) ```
-And Finally, **Program** is assigned the **Room** with specific relationship _:W10_ which specify timeslot of Wednesday at 10:00 and type of timeslot. Lecture for all the groups of Students in the Program or _'Group A'_ for the specific groups practical lesson.
-
+And Finally, **Program** is assigned the **Room** with specific relationship _:W10_ which specify timeslot of Wednesday at 10:00. The type of timeslot can be Lecture for all the groups of Students in the Program or _'Group A'_ for the specific group practical lesson.  
 
 ### Student queries
 Demonstrate and explain query for individual student timetable.
@@ -85,9 +84,6 @@ Demonstrate and explain query for specific room availability.
 
 ### Lecture queries
 Demonstrate and explain query for specific room availability.
-
-### Use of Graph database.
-!Include advantages for creating a new timetable, only by dropping relations, keeping all nodes.!
 
 ### References
 [1] GMIT. Galway mayo institute of technology - web timetables. http://timetable.gmit.ie/.  
