@@ -81,10 +81,61 @@ And Finally, **Program** is assigned the **Room** with specific relationship _:W
 Demonstrate and explain query for individual student timetable.
 
 ### Room queries
-Demonstrate and explain query for specific room availability.
-
+To get the timetable for the specific room. Here's the example for the **room 436**:  
+``` MATCH (r:Room{name:'436'})-[timeslot]-(module)-[:LECTURE]-(lecture) return type(timeslot),module.name,lecture ```  
+And the result of the query as text:  
+ ```
+╒════════════════╤══════════════════╤═════════════════╕  
+│"type(timeslot)"│"module.name"     │"lecture"        │  
+╞════════════════╪══════════════════╪═════════════════╡  
+│"TH15"          │"Server Side RAD" │{"name":"Gerard"}│  
+├────────────────┼──────────────────┼─────────────────┤  
+│"TH14"          │"Server Side RAD" │{"name":"Gerard"}│  
+├────────────────┼──────────────────┼─────────────────┤  
+│"TU17"          │"Server Side RAD" │{"name":"Gerard"}│  
+├────────────────┼──────────────────┼─────────────────┤  
+│"TU16"          │"Server Side RAD" │{"name":"Gerard"}│  
+├────────────────┼──────────────────┼─────────────────┤  
+│"TU15"          │"Software Testing"│{"name":"Martin"}│  
+├────────────────┼──────────────────┼─────────────────┤  
+│"TU14"          │"Software Testing"│{"name":"Martin"}│  
+├────────────────┼──────────────────┼─────────────────┤  
+│"M16"           │"Server Side RAD" │{"name":"Gerard"}│  
+├────────────────┼──────────────────┼─────────────────┤  
+│"M17"           │"Server Side RAD" │{"name":"Gerard"}│  
+├────────────────┼──────────────────┼─────────────────┤  
+│"TU9"           │"Software Testing"│{"name":"Martin"}│  
+├────────────────┼──────────────────┼─────────────────┤  
+│"TU10"          │"Software Testing"│{"name":"Martin"}│  
+└────────────────┴──────────────────┴─────────────────┘  
+```
 ### Lecture queries
-Demonstrate and explain query for specific room availability.
+To get the timetable for the specific Lecture. Here's the example for **Damien** who lecture 2 modules in this example:  
+``` MATCH (l:Staff{name:'Damien'})-[:LECTURE]-(m:Module)-[timeslot]-(room) WHERE type(timeslot) <> "TOUGHT_IN" RETURN m.name,type(timeslot), room.name ```   
+And the result of the query as text:  
+ ```
+╒═══════════════════════╤════════════════╤═══════════╕
+│"m.name"               │"type(timeslot)"│"room.name"│
+╞═══════════════════════╪════════════════╪═══════════╡
+│"Professional Practice"│"W11"           │"208"      │
+├───────────────────────┼────────────────┼───────────┤
+│"Mobile Applications 2"│"TH11"          │"PF18"     │
+├───────────────────────┼────────────────┼───────────┤
+│"Mobile Applications 2"│"TH10"          │"PF18"     │
+├───────────────────────┼────────────────┼───────────┤
+│"Mobile Applications 2"│"TH9"           │"PF18"     │
+├───────────────────────┼────────────────┼───────────┤
+│"Mobile Applications 2"│"TH12"          │"PF18"     │
+├───────────────────────┼────────────────┼───────────┤
+│"Mobile Applications 2"│"TU11"          │"470"      │
+├───────────────────────┼────────────────┼───────────┤
+│"Mobile Applications 2"│"TU12"          │"470"      │
+├───────────────────────┼────────────────┼───────────┤
+│"Mobile Applications 2"│"M13"           │"223"      │
+├───────────────────────┼────────────────┼───────────┤
+│"Mobile Applications 2"│"M12"           │"223"      │
+└───────────────────────┴────────────────┴───────────┘
+```
 
 ### References
 [1] GMIT. Galway mayo institute of technology - web timetables. http://timetable.gmit.ie/.  
