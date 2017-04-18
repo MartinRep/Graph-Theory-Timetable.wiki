@@ -57,7 +57,7 @@ To create the **Room**:
 ### And now we create relationships between the Nodes we created.  
 **We are using temporary references we used creating Nodes. Those are only session/query references. Must be used in the same query!**  
 
-``` CREATE (CSDY3S6)-[:PART_OF]->(DCSAP) ```
+``` CREATE (CSDY3S6)-[:PART_OF]->(DCSAP) ```  
 A **Program** is part of a **Department**. 
 
 ``` CREATE (graph)-[:TOUGHT_IN {period:['Semester 6']}]->(CSDY3S6) ```  
@@ -71,7 +71,7 @@ A **Lecturer** is teaching the **Module**. This relationship can be used by mult
 ``` CREATE (stu1)-[:PART_OF{group:['A']}]->(groupA) ```  
 A **Student** is part of the sub **Group** student in a class. This solution gives freedom to be part of different groups like societies in a case of Room booking for a special occasion.
 
-``` CREATE (groupA)-[:IN]->(CSDY3S6) ```
+``` CREATE (groupA)-[:IN]->(CSDY3S6) ```  
 A **Group** is part of the **Program**.  
 
 ``` CREATE (graph)-[:W10{type:['Lecture']}]->(R938) ```
