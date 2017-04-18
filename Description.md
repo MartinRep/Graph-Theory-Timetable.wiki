@@ -4,7 +4,7 @@ Neo4j is a graph database management system developed by Neo Technology, Inc. De
 ## Timetable
 Room, Student, Lecturer structure. Challenges described.
 
-## Compartment between Relational and Graph databases
+## Comparison between Relational and Graph database
 Why use graph theory to improve the timetable management system.
 
 ## References
