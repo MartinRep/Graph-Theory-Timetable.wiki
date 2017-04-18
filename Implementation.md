@@ -55,7 +55,7 @@ To create the **Room**:
 ``` CREATE (R938:Room {name:"938", capacity:60, location:"Galway Dublin road", type:"lecture"}) ```  
 
 ### And now we create relationships between the Nodes we created.  
-**We are using temporary references we used when creating Nodes. Those are only session/query references. Must be used in the same query!**  
+**We are using temporary references we used creating Nodes. Those are only session/query references. Must be used in the same query!**  
 
 ``` CREATE (CSDY3S6)-[:PART_OF]->(DCSAP) ```
 A **Program** is part of a **Department**. 
