@@ -29,20 +29,29 @@ The rest of the prototype data to created students and relationships between the
 
 
 ## Database Schema
+Database schema was created to make a transition to new semester or any potential changes easy to implement.  
+![Schema](https://github.com/MartinRep/Graph-Theory-Timetable/blob/master/assets/DbSchema.PNG)  
 
 ### Departments
+Are represented as Nodes and are on a top of the schema tree as they are expected to remain unchanged most of the time. They have label type of name. 
 
 ### Programmes
+Are represented as Nodes and are directly connected to the Department by relationship _PART_OF_. They have label type of **name** and **semester**. These are used to tight together Department, Group and Modules for period or semester.  
 
 ### Modules
-
-### Staff
+Are represented as Nodes and are directly connected to Program by relationship _TOUGHT_IN_ and have a label type of **period** which determine semester in which is the module for the program taught. This enables to make the module available for different Programs in different semesters without of need of duplicated data. 
 
 ### Groups
+Are represented as Nodes and are directly connected to the Program by relationship _IN_ and have a label type of **name**. This allows keeping the structure of the groups intact when the class is progressing to next year. Just by changing the relationship connection from one Program to another the groups will progress to another year. This can minimalise the need of updating timetable every year if no other major changes occur in the structure of Programmes.  
 
-### Students
+### Student
+Are represented as Nodes and are only directly connected to the Group only by relationship _PART_OF_ type which has a property of **group** and has a labels of type **Lname** as Last Name, **Fname** as First name, **dob** as Date of birth and gNumber as unique GMIT identifier.
+
+### Staff
+Are represented as Nodes and are only directly connected to the Module only by relationship _LECTURE_ type. Labels can be expanded to include the number of maximum hours available to work or even specific timeslots. This allows to assign staff to different modules in regards of qualification and their available timeslots.
 
 ### Timeslots
+Are represented as Relationships between Modules and Rooms. 
 
 ### References
 [1] GMIT. Galway mayo institute of technology - web timetables. http://timetable.gmit.ie/.  
