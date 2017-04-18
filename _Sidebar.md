@@ -1,0 +1,5 @@
+[Home](https://github.com/MartinRep/Graph-Theory-Timetable/wiki)  
+[Description](https://github.com/MartinRep/Graph-Theory-Timetable/wiki/Description)  
+[Design](https://github.com/MartinRep/Graph-Theory-Timetable/wiki/Design)  
+[Implementation](https://github.com/MartinRep/Graph-Theory-Timetable/wiki/Implementation)  
+[Conclusion](https://github.com/MartinRep/Graph-Theory-Timetable/wiki/Conclusion)
