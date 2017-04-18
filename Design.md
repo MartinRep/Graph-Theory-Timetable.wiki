@@ -15,6 +15,3 @@ Describe in detail function of nodes and relationships in this project. What is 
 ### Students
 
 ### Timeslots
-
-### Use of Graph database.
-!Include advantages for creating a new timetable, only by dropping relations, keeping all nodes.!
