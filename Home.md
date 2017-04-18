@@ -2,7 +2,7 @@
 ***
 ## Introduction
 
-This repository was created as a part of the Third level education module project. This should prototype
+This repository was created as a part of the Third level education module project. Project is aiming to prototype
 and possibly find a solution for a timetable issues in college like environment.
  
 ### Requirements
