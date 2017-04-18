@@ -1,7 +1,7 @@
 ### Sample Data acquisition
 
 As required sample data from GMIT[1] timetable were acquired from timetable.gmit.ie website. My first attempted to get current database schema by contacting person in charge of timetable in GMIT. She referred me to her manager which I never got any reply from, that let me get sample data by scraping timetable website using Chome extension Scraper[2]. Extension let you choose which part of website data you want to save. Xpath or jQuery reference are used for data location. As seen on picture bellow.  
-![](Graph-Theory-Timetable/assets/Scraper_Programmes.PNG?raw=true)
+![](assets/Scraper_Programmes.PNG)
 
 
 ### Create database
