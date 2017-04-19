@@ -26,4 +26,7 @@ obtained the data in your prototype database.
 ### References
 [1] GMIT. Galway mayo institute of technology - web timetables.
 http://timetable.gmit.ie/  
-[2] Neo Technology Inc. Neo4j: The world’s leading graph database. https://neo4j.com/  
+[2] Neo Technology Inc. Neo4j: The world’s leading graph database. https://neo4j.com/ 
+
+ 
+                              [Description](https://github.com/MartinRep/Graph-Theory-Timetable/wiki/Description)
