@@ -6,8 +6,8 @@ This repository was created as a part of the Third level education module projec
 and possibly find a solution for a timetable issues in college like environment.
  
 ### Requirements
-You are required to design and prototype a Neo4j [2] database for use
-in a timetabling system for a third level institute like GMIT [1]. The database
+You are required to design and prototype a Neo4j [1] database for use
+in a timetabling system for a third level institute like GMIT [2]. The database
 should store information about student groups, classrooms, lecturers, and
 work hours – just like the currently used timetabling system at GMIT.
 The document should clearly state what data needs to be stored by a
@@ -24,6 +24,6 @@ obtained the data in your prototype database.
 
 
 ### References
-[1] GMIT. Galway mayo institute of technology - web timetables.
-http://timetable.gmit.ie/  
-[2] Neo Technology Inc. Neo4j: The world’s leading graph database. https://neo4j.com/ 
+[1] Neo Technology Inc. Neo4j: The world’s leading graph database. https://neo4j.com/   
+[2] GMIT. Galway mayo institute of technology - web timetables.
+http://timetable.gmit.ie/
