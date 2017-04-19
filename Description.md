@@ -3,16 +3,15 @@ Neo4j is a graph database management system developed by Neo Technology, Inc. De
 
 ## Timetable
 Timetable system in GMIT is used to utilise and organise rooms usage. These are being mainly used for lectures and practical classes, exams but can be used for other purposes, like meetings or tutorials.  
-Staff and students frequently use this system to find where and when are an activity they participating in is conducted.  
 
 Rooms are divided by capacity and specialised equipment, like a computer, chemical laboratories.
-Students are attending programmes which are housed by their respected departments. Each program has Modules and each module has assigned the number of hours. These hours can be divided into lectures and practical hours depending on a module. Practical hours usually require specialised room.  
+Students are attending programmes which are housed by their respected departments. Each program has modules and each module has defined the number of hours. These hours can be divided into lectures and practical hours depending on a module. Practical hours usually require specialised room.  
 
 Students participate in a program and are divided into designated groups. Each group of students has separate practical classes.
 
-Staff usually lecture the lectures and/or lead the practical classes. Different staff can participate in one or many modules.
+Staff usually lecture the lectures and/or lead the practical classes. Different staff can participate in one or many modules and different modules can have one or many staff.
 
-The timetable is generated at the beginning of each semester and mostly remain unchanged throughout its duration.
+The timetable is generated at the beginning of each semester and mostly remain unchanged throughout its duration. Staff and students frequently use this system throughout of semester to find where and when are an activity they participating in is conducted.  
 
 ## Comparison between Relational and Graph database
 Relational databases store highly structured data in tables with predetermined columns of certain types and many rows of the same type of information, and, thanks in part to the rigidity of their organisation, require developers and applications to strictly structure the data used in their applications.  
