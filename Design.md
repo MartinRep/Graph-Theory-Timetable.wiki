@@ -5,7 +5,7 @@ As required sample data from GMIT[1] timetable were acquired from timetable.gmit
 
 This data helped me to create prototype Database for testing purposes, but this method is inefficient for acquiring larger, more complex data structures.
 
-Neo4j provide few methods to migrate data from relational databases. Data can be imported from CSV[3] or spreadsheet format files[4]. The absence of current GMIT timetable database schema makes cypher example impossible.
+Neo4j provide few methods to migrate data from relational databases. Data can be imported from CSV[3] or spreadsheet format files[4].  
 
 The rest of the prototype data to created students and relationships between them and groups was accomplished by simple javascript. 
 ``` var students = [];  
