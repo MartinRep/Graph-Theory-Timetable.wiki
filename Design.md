@@ -7,7 +7,7 @@ This data helped me to create prototype Database for testing purposes, but this 
 
 Neo4j provide few methods to migrate data from relational databases. Data can be imported from CSV[3] or spreadsheet format files[4].  
 
-The rest of the prototype data to created students and relationships between them and groups was accomplished by simple javascript. 
+The rest of the prototype data to create students and relationships between them and groups was accomplished by simple javascript. 
 ``` var students = [];  
    for (var index = 0; index < 30; index++) {  
         var student = "CREATE (stu" + index + ":Student {Fname:\"name" + index + "\", Lname:\"forename" + index + "\", gNumber:\"G0" + index + "23456\", dob:\"01/01/1997\"})<br\>";  
