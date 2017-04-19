@@ -1,7 +1,3 @@
-Say something how, why the use of graph DB can be beneficial.
+#Conclusion
 
-### Use of Graph database.
-!Include advantages for creating a new timetable, only by dropping relations, keeping all nodes.!  
-
-## Future database expansion
-Explain and demonstrate how simple is to expand on DB, just by adding new properties to nodes. New skills of lecturer, new modules for a student.
+As timetable system consists mostly of static data and is frequently accessed by multiple users and with graph database, better support for a connection between data and benefits of using only part of the database when making queries makes a better candidate for timetable system. A further advantage can be utilised when creating a new timetable by only dropping relationships between rooms and modules while keeping most of the database intact. A different approach can be achieved by keeping existing relationships between rooms and modules and only rearranging connections between student groups and programmes. This will keep the timetable intact for all the classes. Students in their groups will simply start using timetable from the previous year. First years will use second years timetable and so on.
