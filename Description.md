@@ -14,6 +14,6 @@ In a graph database, each record has to be examined individually during a query 
 To Sum it up, the key difference between a graph and relational database is that relational databases work with sets while graph databases work with paths. Graph databases are much faster than relational databases for connected data. A consequence of this is that query latency in a graph database is proportional to how much of the graph you choose to explore in a query, and is not proportional to the amount of data stored.
 
 ## References
-[1] Atomicity Consistency Isolation Durability (ACID) is a concept referring to a database system’s four transaction properties: atomicity, consistency, isolation, and durability.
-[2] DB-Engines Ranking of Graph DBMS. DB-Engines. February 2016. Retrieved 2016-02-28
-[3] The GNU General Public License (GNU GPL or GPL) is a widely used free software license, which guarantees end users the freedom to run, study, share and modify the software.
+[1] Atomicity Consistency Isolation Durability (ACID) is a concept referring to a database system’s four transaction properties: atomicity, consistency, isolation, and durability.  
+[2] DB-Engines Ranking of Graph DBMS. DB-Engines. February 2016. Retrieved 2016-02-28  
+[3] The GNU General Public License (GNU GPL or GPL) is a widely used free software license, which guarantees end users the freedom to run, study, share and modify the software.  
