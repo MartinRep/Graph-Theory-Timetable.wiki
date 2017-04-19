@@ -1,6 +1,3 @@
-## Neo4j
-Neo4j is a graph database management system developed by Neo Technology, Inc. Described by its developers as an ACID-compliant[1] transactional database with native graph storage and processing, Neo4j is the most popular graph database according to db-engines.com.[2] Neo4j is available in a GPL3-licensed[3] open-source "community edition". The data structure in Neo4j is as everything is stored in the form of either an edge, a node, or an attribute. Each node and edge can have any number of attributes. Both the nodes and edges can be labelled. Labels can be used to narrow searches. As of version 2.0, indexing was added to Cypher with the introduction of schemas.
-
 ## Timetable
 Timetable system in GMIT is used to utilise and organise rooms usage. These are being mainly used for lectures and practical classes, exams but can be used for other purposes, like meetings or tutorials.  
 
@@ -20,7 +17,10 @@ Graph databases have better support for a connection between data (relationships
 
 In a graph database, each record has to be examined individually during a query in order to determine the structure of the data, on the other hand, relational databases, use less storage space because they don't have to store all the relationships at the individual record level. This means that graph databases are well-suited to irregular, complex structures.
 
-To Sum it up, the key difference between a graph and relational database is that relational databases work with sets while graph databases work with paths. Graph databases are much faster than relational databases for connected data. A consequence of this is that query latency in a graph database is proportional to how much of the graph you choose to explore in a query, and is not proportional to the amount of data stored.
+To Sum it up, the key difference between a graph and relational database is that relational databases work with sets while graph databases work with paths. Graph databases are much faster than relational databases for connected data. A consequence of this is that query latency in a graph database is proportional to how much of the graph you choose to explore in a query, and is not proportional to the amount of data stored.  
+
+## Neo4j
+Neo4j is a graph database management system developed by Neo Technology, Inc. Described by its developers as an ACID-compliant[1] transactional database with native graph storage and processing, Neo4j is the most popular graph database according to db-engines.com.[2] Neo4j is available in a GPL3-licensed[3] open-source "community edition". The data structure in Neo4j is as everything is stored in the form of either an edge, a node, or an attribute. Each node and edge can have any number of attributes. Both the nodes and edges can be labelled. Labels can be used to narrow searches. As of version 2.0, indexing was added to Cypher with the introduction of schemas.  
 
 ## References
 [1] Atomicity Consistency Isolation Durability (ACID) is a concept referring to a database system’s four transaction properties: atomicity, consistency, isolation, and durability.  
