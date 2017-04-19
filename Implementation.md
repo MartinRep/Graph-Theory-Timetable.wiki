@@ -48,10 +48,10 @@ The **Group** is part of the **Program**.
 ## Populating the timetable
 
 ``` CREATE (graph)-[:W10{type:['Lecture']}]->(R938) ```  
-The **Program** is assigned the **Room** with specific relationship _:W10_ which specify timeslot of Wednesday at 10:00.   The type of timeslot can be Lecture for all the groups of Students in the Program or _'Group A'_ for the specific group practical lesson. Here is the **important** part where API must implement logic when creating an actual timetable and check if the room is available in a particular timeslot by checking the existence of _type(timeslot)_ and prevent overuse of the room by counting room's relationships.  
+The **Program** is assigned the **Room** with specific relationship _:W10_ which specify timeslot of Wednesday at 10:00.   The type of timeslot can be Lecture for all the groups of Students in the Program or _'Group A'_ for the specific group practical lesson. Here is the **important** part where API must implement logic. When creating a timetable check must be made to ensure the room is available for a particular timeslot. This can be done by checking the existence of _type(timeslot)_ relationship for the room. To prevent overuse of the room relationship number count can be checked.  
 
 **Example**: ``` MATCH  (r:Room{name:'938'})-[tSlot]-() WHERE type(tSlot) <> 'W10' RETURN r.name ```  
-_Is the room 938 free on Wednesday at 10:00?_   
+_Is the room 938 available on Wednesday at 10:00?_   
 Query will return name of the room if the timeslot is available, returns null if it is already occupied.
 
 **Example**: ``` MATCH (r:Room)-[tSlot]-() RETURN r.name,count(tSlot) ```  
