@@ -1,4 +1,4 @@
-###  To create database
+##  To create database
 First, we create **Department** as that node sits on the top of the structural tree.   
 ``` CREATE (DCSAP:Department {name:"Galway Campus - Dept of Computer Science & Applied Physics"})```  
 This node doesn't contain any other information than a name. Further info can be included if necessary.  
@@ -45,7 +45,7 @@ The **Student** is part of the sub **Group** student in a class. This solution g
 ``` CREATE (groupA)-[:IN]->(CSDY3S6) ```  
 The **Group** is part of the **Program**.  
 
-### Populating the timetable
+## Populating the timetable
 
 ``` CREATE (graph)-[:W10{type:['Lecture']}]->(R938) ```  
 The **Program** is assigned the **Room** with specific relationship _:W10_ which specify timeslot of Wednesday at 10:00.   The type of timeslot can be Lecture for all the groups of Students in the Program or _'Group A'_ for the specific group practical lesson. Here is the **important** part where API must implement logic when creating an actual timetable and check if the room is available in a particular timeslot by checking the existence of _type(timeslot)_ and prevent overuse of the room by counting room's relationships.  
