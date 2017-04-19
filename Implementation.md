@@ -32,18 +32,18 @@ To create the **Room**:
 A **Program** is part of a **Department**. 
 
 ``` CREATE (graph)-[:TOUGHT_IN {period:['Semester 6']}]->(CSDY3S6) ```  
-A **Module** is though in a **Program** and is though in 6 semester of the Program, this gives a space for a change if Module plan changes.
+The **Module** is though in a **Program** and is though in 6 semester of the Program, this gives a space for a change if Module plan changes.
 
 ``` CREATE (lect1)-[:LECTURE]->(graph) ```  
-A **Lecturer** is teaching the **Module**. This relationship can be used by multiple lecturers, depending on how many are qualified to teach the Module.  
+The **Staff** is teaching the **Module**. This relationship can be used by multiple lecturers, depending on how many are qualified to teach the Module.  
 
 
 
 ``` CREATE (stu1)-[:PART_OF{group:['A']}]->(groupA) ```  
-A **Student** is part of the sub **Group** student in a class. This solution gives freedom to be part of different groups like societies in a case of Room booking for a special occasion.
+The **Student** is part of the sub **Group** student in a class. This solution gives freedom to be part of different groups like societies in a case of Room booking for a special occasion.
 
 ``` CREATE (groupA)-[:IN]->(CSDY3S6) ```  
-A **Group** is part of the **Program**.  
+The **Group** is part of the **Program**.  
 
 ### Populating the timetable
 
